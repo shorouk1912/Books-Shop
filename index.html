@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Books Shop</title>
+</head>
+<body>
+    <nav>
+        <img src="images/logo.png" alt="">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Product</a></li>
+            <li><a href="">Services</a></li>
+        </ul>
+        <div class="links">
+            <a href="#Contact">Contact Us</a>
+        </div>
+    </nav>
+    <header class="hidden">
+        <h1>Travel with Every Book Enjoy a Journey Through Words</h1>
+        <img class="img1" src="images/hero.png" alt="">
+        <img src="images/books.png" alt="">
+    </header>
+    <div id="about" class="hidden">
+        <div class="contant">
+            <h2>About Book Shelf</h2>
+            <p>Welcome back to your sanctuary of stories and adventures! Log in to access your personalized bookshelf, explore a world of new releases, and reconnect with your favorite reads. Whether you're here for knowledge, inspiration, or a new journey, we're excited to have you back. Let’s dive into the pages together!</p>
+        </div>
+        <img src="images/about.jpeg" alt="">
+    </div><!-- products -->
+    <div id="products">
+        <div class="title">
+            <h3>Discover Your Next Read</h3>
+        </div>
+        <section id="new-releases">
+            <h2>New Releases</h2>
+            <div class="carousel-container">
+            <button id="prev">‹</button>
+            <div class="slider" id="book-slider">
+            <!-- JS will inject books here -->
+            </div>
+            <button id="next">›</button>
+            </div>
+        </section>
+    </div><!-- testimonials -->
+    <section id="testimonials" class="hidden">
+        <h2>What Readers Say</h2>
+        <div class="testimonial-container">
+        <div class="testimonial">
+            <p>"A magical place full of stories! Love it!"</p>
+            <span>— Sarah M.</span>
+        </div>
+        <div class="testimonial">
+            <p>"Best bookshop online! Fast delivery & great collection."</p>
+            <span>— Ahmed K.</span>
+        </div>
+        <div class="testimonial">
+            <p>"I always find my next favorite book here."</p>
+            <span>— Yasmine A.</span>
+        </div>
+        </div>
+    </section>
+    <section id="newsletter" class="hidden">
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Get updates on new books, deals, and more!</p>
+        <form>
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <footer id="Contact">
+        <div class="logo">
+            <img src="images/logo.png" alt="">
+            
+        </div>
+        <div class="data">
+            <h4>Company</h4>
+            <ul>
+                <li>About Us</li>
+                <li>Blog</li>
+                <li>Contact us</li>
+                <li>Pricing</li>
+            </ul>
+        </div>
+        <div class="data">
+            <h4>Support</h4>
+            <ul>
+                <li>Help center</li>
+                <li>Termes of services</li>
+                <li>Privacy policy</li>
+                <li>Status</li>
+            </ul>
+        </div>
+    </footer>
+    <p> &copy; 2024 Books Shop. All Rights Reserved.</p>
+    <script src="main.js"></script>
+</body>
+</html>
